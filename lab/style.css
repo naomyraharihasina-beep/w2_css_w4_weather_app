@@ -29,35 +29,33 @@ h1 {
   font-weight:bolder;  
 }
 
-/* ==== 🔎 Input Field ==== */
 input {
-  /* TODO: Style the input field:
-     - Uniform height with button
-     - Internal spacing
-     - Rounded corners
-     - Responsive width
-     - Good font size
-     - Margin below
-     - Border with visible contrast
-  */
+  width: 310px;
+  padding: 5px;
+  height: 30px;
+  border: 3px solid #e18e45;
+  border-radius: 10px;
+  font-size: ;
+  margin-bottom: 14px;
 }
 
-/* ==== 🔘 Button ==== */
 button {
-  /* TODO: Style the button:
-     - Padding
-     - Background styling
-     - Text styling
-     - Border radius
-     - Font size
-     - Cursor pointer
-     - Margin top
-     - Transition effect (for hover)
-  */
+  width: 145px;
+  padding: 5px;
+  height: 35px;
+  background-color: #e67e22;
+  color: white;
+  text-align: center;
+  border: #e67e22;
+  border-radius: 10px;
+  font-size: small ;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 5px;
 }
 
 button:hover {
-  /* TODO: Add hover/active styling to make the button interactive */
+  background-color: #fda085;
 }
 
 /* ==== 🌦️ Weather Info ==== */
