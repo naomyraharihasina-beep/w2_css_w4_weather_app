@@ -1,7 +1,6 @@
-/* ==== 🌤️ Base Styles – Already Set ==== */
 body {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background: linear-gradient(120deg, #f6d365, #fda085); /* nice modern gradient */
+  background: linear-gradient(120deg, #f6d365, #fda085); 
   height: 100vh;
   margin: 0;
   display: flex;
@@ -10,7 +9,6 @@ body {
   flex-flow: column;
 }
 
-/* ==== 📦 Container ==== */
 .container {
   background: white;
   padding: 2rem;
@@ -20,14 +18,15 @@ body {
   text-align: center;
   display: flex;
   justify-content: center;
-  /* TODO: Add vertical layout (e.g., flex-direction: column) if needed */
+  align-items: center;
+  flex-direction: column;
 }
 
-/* ==== 🏷️ Title ==== */
 h1 {
   margin-bottom: 1rem;
   color: #e67e22;
-  /* TODO: Add any typography styling if desired */
+  font-size: xx-large;
+  font-weight:bolder;  
 }
 
 /* ==== 🔎 Input Field ==== */
