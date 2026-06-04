@@ -58,27 +58,28 @@ button:hover {
   background-color: #fda085;
 }
 
-/* ==== 🌦️ Weather Info ==== */
 .weather {
   margin-top: 1.5rem;
-  /* TODO: Style this section like a weather "card":
-     - Use shadows or border
-     - Padding and spacing
-     - Flex or grid layout for icon + text
-     - Responsive width or layout
-  */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 1rem;
+  background-color: #fff;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
 }
 
 .weather img {
   margin-top: 0.5rem;
   width: 80px;
-  /* Optional: Add effects or conditional styling later */
 }
+  /* Optional: Add effects or conditional styling later */
 
 .dropdown {
   position: relative;
-  /* Container for input + suggestions dropdown */
 }
+  /* Container for input + suggestions dropdown */
 
 #suggestions {
   list-style: none;
@@ -93,9 +94,9 @@ button:hover {
   border-top: none;
   border-radius: 0 0 0.5rem 0.5rem;
   z-index: 1000;
-  display: none; /* JS will toggle this */
+  display: none; 
+}/* JS will toggle this */
   /* TODO: Adjust style if needed for clarity/contrast */
-}
 
 #suggestions li {
   padding: 0.6rem;
