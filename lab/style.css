@@ -109,3 +109,11 @@ button:hover {
 #suggestions li:hover {
   background-color: #fceae0;
 }
+
+.footer p {
+  background-color: antiquewhite;
+  color: #e67e22;
+  border: #e67e22;
+  border-radius: 1rem;
+  text-align: end;
+}
