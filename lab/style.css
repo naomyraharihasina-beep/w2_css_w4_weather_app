@@ -74,12 +74,10 @@ button:hover {
   margin-top: 0.5rem;
   width: 80px;
 }
-  /* Optional: Add effects or conditional styling later */
 
 .dropdown {
   position: relative;
 }
-  /* Container for input + suggestions dropdown */
 
 #suggestions {
   list-style: none;
@@ -95,8 +93,7 @@ button:hover {
   border-radius: 0 0 0.5rem 0.5rem;
   z-index: 1000;
   display: none; 
-}/* JS will toggle this */
-  /* TODO: Adjust style if needed for clarity/contrast */
+}
 
 #suggestions li {
   padding: 0.6rem;
