@@ -11,23 +11,21 @@
   <script src="weatherData.js"></script>
   <script src="app.js"></script>
 
+  <div class="container">
+
   <header>
     <h1>Weather App</h1>
   </header>
-
+  
   <main>
-    <div class="input-group">
+    <div class="dropdown">
       <input type="text" id="cityInput" placeholder="Enter your city...">
-      <button id="btn">Get Weather</button>
-      <ul class="suggestions"></ul>
+      <button id="weather">Get Weather</button>
+      <ul id="suggestions"></ul>
     </div>
-    <section>
-      <div id="weatherInfo"></div>
-    </section>
-  </main>
- 
-  <footer>
-    <p>&copy; 2026 Weather App by Naomy Raharihasina</p>
-  </footer>
+    <section id="weatherInfo"></section>
+  </main>  
+
+  </div>
 </body>
 </html>
